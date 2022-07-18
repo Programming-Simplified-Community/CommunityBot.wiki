@@ -18,6 +18,12 @@ This is ultimately developer preference. These are the suggested IDEs
 We're utilizing C# Net 6.0 right now
 [Net 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
 
+We're utilizing Discord.NET as our bot library
+
+[Discord.Net Doc Site](https://discordnet.dev/)
+
+[Discord.NET Github](https://github.com/discord-net/Discord.Net)
+
 # Docker
 If you are testing, or adding to the Challenge Assistant service Docker **IS REQUIRED**. 
 [Docker](https://docs.docker.com/get-docker/)
