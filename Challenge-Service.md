@@ -1,3 +1,6 @@
+![image](https://user-images.githubusercontent.com/28987352/179444313-00b83e60-4e83-486e-9cb0-dcdcb2a1525a.png)
+
+
 This is the most complex part of the application as it involves a lot of different parts within the organization.
 
 First and foremost, this leverages Docker. User-code gets shoved into a container (networking disabled) where their code undergoes a series of tests.
