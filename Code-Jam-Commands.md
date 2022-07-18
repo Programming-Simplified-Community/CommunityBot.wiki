@@ -63,3 +63,28 @@ By nothing happens, the message is deleted but no changes are made to the role o
 ```yml
 teamName: The suggested name
 ```
+
+# Topic commands
+
+### set-reg-dates / set-sub-dates
+
+**Permissions**: `Administrator`
+
+Allows user to update the registration or submission date period for a specific topic.
+
+**Parameters**:
+```yml
+topic: AutoCompleted via ModeratorJamTopicAutoCompleteProvider
+startMonth: DateMonthEnum
+startDay: int
+endMonth: DateMonthEnum
+endDay: int
+```
+
+# Bot Commands
+
+## shutdown
+
+**Permissions**: `Administrator`
+
+Cleanly shut the bot down.
